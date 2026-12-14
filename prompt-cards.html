@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Build Day prompt cards</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;600&family=Newsreader:opsz,wght@6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+@page { size: letter landscape; margin: 0; }
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:#F5EFE0;color:#1D1B18;font-family:"Newsreader",Georgia,serif;
+  background-image:radial-gradient(rgba(29,27,24,.10) .6px,transparent .7px),radial-gradient(rgba(140,35,24,.07) .8px,transparent .9px);
+  background-size:7px 7px,13px 13px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sheet{width:11in;height:8.5in;padding:.38in;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:.26in}
+.card{position:relative;border:3px solid #1D1B18;box-shadow:5px 5px 0 #8C2318;background:rgba(243,236,216,.75);
+  padding:.18in .2in .16in;display:flex;flex-direction:column;overflow:hidden}
+.card::before{content:"";position:absolute;inset:5px;border:1.2px solid rgba(29,27,24,.45);pointer-events:none}
+.card__top{display:flex;justify-content:space-between;align-items:baseline}
+.card__eyebrow{font-family:"Oswald",sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.16em;font-size:10.5px}
+.card__num{font-family:"Anton",Impact,sans-serif;color:#8C2318;font-size:26px;line-height:1}
+.card__title{font-family:"Anton",Impact,sans-serif;font-weight:400;text-transform:uppercase;color:#8C2318;font-size:34px;line-height:.95;margin:6px 0 10px;letter-spacing:.005em}
+.card__prompt{border-top:2px dashed #1D1B18;padding-top:8px;flex:1}
+.card__lbl{font-family:"IBM Plex Mono",monospace;font-size:8.5px;letter-spacing:.16em;text-transform:uppercase;color:#8C2318}
+.card__prompt p{margin:5px 0 0;font-size:12.6px;line-height:1.38}
+.ph{font-family:"IBM Plex Mono",monospace;font-size:.86em;background:rgba(140,35,24,.12);padding:0 2px}
+.card__foot{display:flex;gap:12px;align-items:center;border-top:3px solid #1D1B18;padding-top:9px;margin-top:8px}
+.qr{width:.98in;height:.98in;border:2px solid #1D1B18;background:#F5EFE0;display:block}
+.card__foottext{display:flex;flex-direction:column;gap:2px}
+.card__foottext b{font-family:"Oswald",sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.1em;font-size:12px}
+.card__foottext span{font-family:"IBM Plex Mono",monospace;font-size:8.6px;line-height:1.3}
+.card__foottext small{font-family:"Newsreader",serif;font-size:10px;line-height:1.25;margin-top:3px;color:#6B4A2F}
+.card__prompt p{overflow-wrap:anywhere;font-size:11.8px;line-height:1.34}
+.sheet{padding:.32in;gap:.22in}
+.card{padding:.15in .18in .13in}
+.card__num{font-size:23px}
+.card__lbl{font-size:8px}
+.card__title{font-size:29px;margin:3px 0 6px}
+.card__prompt{padding-top:6px}
+.card__foot{padding-top:7px;margin-top:6px;gap:10px}
+.qr{width:.8in;height:.8in}
+.card__foottext small{font-size:9.4px}
+.card__title{font-size:31px;margin:5px 0 8px}
+.card__foot{padding-top:8px;margin-top:6px}
+.qr{width:.9in;height:.9in}
+</style>
+</head>
+<body>
+<div class="sheet">
+<article class="card">
+  <header class="card__top"><span class="card__eyebrow">Build Day presents</span><span class="card__num">01</span></header>
+  <h2 class="card__title">Say hi</h2>
+  <div class="card__prompt"><span class="card__lbl">Paste this into your AI tool</span><p>Walk me step by step, in the browser only and with no terminal, through making a GitHub account if I need one, and adding a file called builders/<span class='ph'>&lt;my-name&gt;</span>.md to https:/<wbr>/<wbr>github.com/<wbr>Savannah-Build-Day/<wbr>savannah-build-day.github.io with my name, what I do, and one thing I want to build in Savannah. Copy builders/_TEMPLATE.md, then help me open a pull request.</p></div>
+  <footer class="card__foot"><img class="qr" src="assets/qr-repo.svg" alt="QR code for the Build Day repo"><div class="card__foottext"><b>Scan to open the repo</b><span>github.com/Savannah-Build-Day/<wbr>savannah-build-day.github.io</span><small>Works in Progress · Thu, Dec 17<br>6 to 8 PM · Foxy Loxy Cafe, 2nd Floor</small></div></footer>
+</article>
+<article class="card">
+  <header class="card__top"><span class="card__eyebrow">Build Day presents</span><span class="card__num">02</span></header>
+  <h2 class="card__title">Post your work in progress</h2>
+  <div class="card__prompt"><span class="card__lbl">Paste this into your AI tool</span><p>Here's what I'm working on: <span class='ph'>[paste or describe]</span>. Write a short Work in Progress card that covers what it is, what works, where I'm stuck, and what help I'd like. Then walk me through adding it to works/<wbr> in https:/<wbr>/<wbr>github.com/<wbr>Savannah-Build-Day/<wbr>savannah-build-day.github.io as a pull request, in the browser only, starting from works/_TEMPLATE.md.</p></div>
+  <footer class="card__foot"><img class="qr" src="assets/qr-repo.svg" alt="QR code for the Build Day repo"><div class="card__foottext"><b>Scan to open the repo</b><span>github.com/Savannah-Build-Day/<wbr>savannah-build-day.github.io</span><small>Works in Progress · Thu, Dec 17<br>6 to 8 PM · Foxy Loxy Cafe, 2nd Floor</small></div></footer>
+</article>
+<article class="card">
+  <header class="card__top"><span class="card__eyebrow">Build Day presents</span><span class="card__num">03</span></header>
+  <h2 class="card__title">Ask for help</h2>
+  <div class="card__prompt"><span class="card__lbl">Paste this into your AI tool</span><p>Turn my problem into a clear GitHub issue for https:/<wbr>/<wbr>github.com/<wbr>Savannah-Build-Day/<wbr>savannah-build-day.github.io/<wbr>issues, with a title starting "Help wanted:", some context, what I've tried, and the help I'm looking for. Remind me to pick the Help wanted template and label it help-wanted.</p></div>
+  <footer class="card__foot"><img class="qr" src="assets/qr-repo.svg" alt="QR code for the Build Day repo"><div class="card__foottext"><b>Scan to open the repo</b><span>github.com/Savannah-Build-Day/<wbr>savannah-build-day.github.io</span><small>Works in Progress · Thu, Dec 17<br>6 to 8 PM · Foxy Loxy Cafe, 2nd Floor</small></div></footer>
+</article>
+<article class="card">
+  <header class="card__top"><span class="card__eyebrow">Build Day presents</span><span class="card__num">04</span></header>
+  <h2 class="card__title">Give help</h2>
+  <div class="card__prompt"><span class="card__lbl">Paste this into your AI tool</span><p>Read the open help-wanted issues at https:/<wbr>/<wbr>github.com/<wbr>Savannah-Build-Day/<wbr>savannah-build-day.github.io/<wbr>issues?q=is%3Aissue+is%3Aopen+label%3Ahelp-wanted and pick one I could reply to with my skills in <span class='ph'>[X]</span>. Draft a useful, kind comment I can post.</p></div>
+  <footer class="card__foot"><img class="qr" src="assets/qr-repo.svg" alt="QR code for the Build Day repo"><div class="card__foottext"><b>Scan to open the repo</b><span>github.com/Savannah-Build-Day/<wbr>savannah-build-day.github.io</span><small>Works in Progress · Thu, Dec 17<br>6 to 8 PM · Foxy Loxy Cafe, 2nd Floor</small></div></footer>
+</article>
+<article class="card">
+  <header class="card__top"><span class="card__eyebrow">Build Day presents</span><span class="card__num">05</span></header>
+  <h2 class="card__title">Improve the site</h2>
+  <div class="card__prompt"><span class="card__lbl">Paste this into your AI tool</span><p>Read the code of the Build Day site at https:/<wbr>/<wbr>github.com/<wbr>Savannah-Build-Day/<wbr>savannah-build-day.github.io (index.html and styles.css) and suggest one small, friendly improvement. Make the change and open a pull request that explains it.</p></div>
+  <footer class="card__foot"><img class="qr" src="assets/qr-repo.svg" alt="QR code for the Build Day repo"><div class="card__foottext"><b>Scan to open the repo</b><span>github.com/Savannah-Build-Day/<wbr>savannah-build-day.github.io</span><small>Works in Progress · Thu, Dec 17<br>6 to 8 PM · Foxy Loxy Cafe, 2nd Floor</small></div></footer>
+</article>
+<article class="card">
+  <header class="card__top"><span class="card__eyebrow">Build Day presents</span><span class="card__num">06</span></header>
+  <h2 class="card__title">Show and tell</h2>
+  <div class="card__prompt"><span class="card__lbl">Paste this into your AI tool</span><p>Help me write a two-minute talk about my project for a room of builders and non-builders. Save it as talks/<span class='ph'>&lt;my-name&gt;</span>.md in https:/<wbr>/<wbr>github.com/<wbr>Savannah-Build-Day/<wbr>savannah-build-day.github.io, starting from talks/<wbr>_TEMPLATE.md, and walk me through opening a pull request in the browser.</p></div>
+  <footer class="card__foot"><img class="qr" src="assets/qr-repo.svg" alt="QR code for the Build Day repo"><div class="card__foottext"><b>Scan to open the repo</b><span>github.com/Savannah-Build-Day/<wbr>savannah-build-day.github.io</span><small>Works in Progress · Thu, Dec 17<br>6 to 8 PM · Foxy Loxy Cafe, 2nd Floor</small></div></footer>
+</article>
+</div>
+</body>
+</html>
