@@ -28,4 +28,4 @@ New to GitHub? Start with card 1. Everything works in the browser.
 
 > Help me write a two-minute talk about my project for a room of builders and non-builders. Save it as talks/<my-name>.md in https://github.com/Savannah-Build-Day/savannah-build-day.github.io, starting from talks/_TEMPLATE.md, and walk me through opening a pull request in the browser.
 
-Questions? Email [SavannahBuildDay@gmail.com](mailto:SavannahBuildDay@gmail.com).
+Questions? Join the [WhatsApp group](https://chat.whatsapp.com/Lv5DWXpQ0Th0JAl52sLe6Q?s=cl&p=i&iam=2).

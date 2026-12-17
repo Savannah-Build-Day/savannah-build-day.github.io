@@ -5,6 +5,14 @@
 - **Site:** https://savannah-build-day.github.io
 - **This repo:** https://github.com/Savannah-Build-Day/savannah-build-day.github.io
 
+## Start with an agent
+
+New here? Point your AI tool at [`AGENTS.md`](AGENTS.md) and paste this prompt:
+
+```
+Read AGENTS.md at https://github.com/Savannah-Build-Day/savannah-build-day.github.io and follow it. Help me join Build Day.
+```
+
 ## Next gathering
 
 **Thursday, December 17, 2026, 6:00 to 8:00 PM**
@@ -15,6 +23,7 @@ Free event. [RSVP on Eventbrite](https://www.eventbrite.com/e/build-day-presents
 
 | Path | What it holds |
 | --- | --- |
+| [`AGENTS.md`](AGENTS.md) | Instructions for an AI agent that adds you to the repo |
 | `index.html`, `styles.css` | The one page site, published with GitHub Pages |
 | [`builders/`](builders/) | One short profile per builder |
 | [`works/`](works/) | Works in progress, shared between nights |
@@ -60,6 +69,6 @@ Open [`PROMPTS.md`](PROMPTS.md), copy a prompt into your favorite AI tool, and l
 - Share only what you are comfortable making public. Everything in this repo is public.
 - Unfinished is welcome.
 
-Questions? Email [SavannahBuildDay@gmail.com](mailto:SavannahBuildDay@gmail.com).
+Questions? Join the [WhatsApp group](https://chat.whatsapp.com/Lv5DWXpQ0Th0JAl52sLe6Q?s=cl&p=i&iam=2).
 
 Proudly built in Savannah, Georgia.
