@@ -1,6 +1,6 @@
-# Build Day presents: Works in Progress
+# Build Day Savannah | Let's Build Something.
 
-**A free, casual Savannah gathering to bring unfinished work to the table and build together.**
+**A full Saturday of building together in Savannah. Leave with something that didn't exist when you walked in.**
 
 - **Site:** https://savannah-build-day.github.io
 - **This repo:** https://github.com/Savannah-Build-Day/savannah-build-day.github.io
@@ -15,9 +15,13 @@ Read AGENTS.md at https://github.com/Savannah-Build-Day/savannah-build-day.githu
 
 ## Next gathering
 
-**Thursday, December 17, 2026, 6:00 to 8:00 PM**
-Foxy Loxy Cafe, 2nd Floor, 1919 Bull Street, Savannah, GA
-Free event. [RSVP on Eventbrite](https://www.eventbrite.com/e/build-day-presents-works-in-progress-tickets-2004501312385)
+**Saturday, January 16, 2027, 9:00 AM - 4:00 PM**
+Club Recess, Recess Hotel & Club CoWorking Space
+7 East Congress Street, Savannah, GA 31401
+Free registration. All ages. In person. Paid parking. Doors at 9:00 AM.
+[Register on Eventbrite](https://www.eventbrite.com/e/build-day-savannah-lets-build-something-tickets-2007768107457?aff=oddtdtcreator)
+
+Works in Progress is the monthly meetup that inspired Build Day. We spend one night a month talking about what we're building. On January 16 we spend a Saturday actually building it.
 
 ## What's in this repo
 
@@ -25,11 +29,12 @@ Free event. [RSVP on Eventbrite](https://www.eventbrite.com/e/build-day-presents
 | --- | --- |
 | [`AGENTS.md`](AGENTS.md) | Instructions for an AI agent that adds you to the repo |
 | `index.html`, `styles.css` | The one page site, published with GitHub Pages |
+| [`assets/stamps/`](assets/stamps/) | Rubber stamp seal sources and web sized derivatives |
 | [`builders/`](builders/) | One short profile per builder |
-| [`works/`](works/) | Works in progress, shared between nights |
+| [`works/`](works/) | Works in progress, shared between gatherings |
 | [`talks/`](talks/) | Two minute show and tell talks |
 | [`PROMPTS.md`](PROMPTS.md) | Six AI prompt cards that help you contribute, with help from ChatGPT, Claude, Cursor, Copilot or any tool you like |
-| [`prompt-cards.pdf`](prompt-cards.pdf) | The same prompt cards, printable, for the tables on Thursday |
+| [`prompt-cards.pdf`](prompt-cards.pdf) | The same prompt cards, printable, for the tables on Build Day |
 
 ## Start here
 
