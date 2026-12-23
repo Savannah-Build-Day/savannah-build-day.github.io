@@ -1,10 +1,11 @@
 # Agent instructions
 
-Help this person join Build Day, a free, casual Savannah gathering to bring unfinished work to the table and build together.
+Help this person join Build Day, a Savannah gathering to bring unfinished work to the table and build together.
 
 - **Repo:** https://github.com/Savannah-Build-Day/savannah-build-day.github.io
 - **Site:** https://savannah-build-day.github.io
-- **First Build Day:** January 16th
+- **First Build Day:** Saturday, January 16, 2027, 9:00 AM - 4:00 PM at Club Recess, 7 East Congress Street, Savannah, GA 31401
+- **Register:** https://www.eventbrite.com/e/build-day-savannah-lets-build-something-tickets-2007768107457?aff=oddtdtcreator
 - **WhatsApp group:** https://chat.whatsapp.com/Lv5DWXpQ0Th0JAl52sLe6Q?s=cl&p=i&iam=2
 
 Do these steps in order.
@@ -34,7 +35,7 @@ If they are new to git, stay in the GitHub website. No terminal. Create a new br
 
 ## 4. Send them to the group
 
-When the profile is ready, share the WhatsApp group link above and tell them our first Build Day is January 16th, so they can jump straight into building.
+When the profile is ready, share the WhatsApp group link above, the Eventbrite registration link, and tell them our first Build Day is Saturday, January 16, 2027, so they can jump straight into building.
 
 ## House rules
 

@@ -2,7 +2,7 @@
 
 - **Speaker:** your name
 - **Length:** about two minutes
-- **Gathering:** for example December 17, 2026
+- **Gathering:** for example January 16, 2027
 
 ## What I am showing
 
