@@ -45,6 +45,7 @@ a{color:inherit}
 .eyebrow{font-family:var(--cond);text-transform:uppercase;font-size:clamp(16px,1.8vw,22px);letter-spacing:.16em;margin:0 0 8px;color:var(--red)}
 .display{font-family:var(--display);font-weight:400;text-transform:uppercase;color:var(--red);line-height:.88;letter-spacing:.005em;
   font-size:clamp(64px,8.4vw,128px);margin:0 0 22px;text-shadow:2px 2px 0 rgba(29,27,24,.12)}
+.hero__position{font-family:var(--cond);font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:clamp(18px,1.8vw,24px);line-height:1.25;color:var(--ink);max-width:28em;margin:0 0 16px}
 .lede{font-size:clamp(20px,1.9vw,24px);max-width:28em;margin:0 0 18px}
 .hero__meta{font-family:var(--cond);text-transform:uppercase;letter-spacing:.08em;font-size:18px;margin:0 0 22px;line-height:1.35}
 .hero__actions,.card__actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
@@ -123,9 +124,12 @@ a{color:inherit}
 @media (max-width:900px){
   .hero,.details,.grid,.pitch__grid,.venue{grid-template-columns:1fr}
   .hero__stamp{order:-1}
-  .hero{padding-top:20px}
-  .hero__stamp img{width:min(62vw,260px)}
-  .display{font-size:clamp(52px,14vw,72px)}
+  .hero{padding-top:16px;gap:16px}
+  .hero__stamp img{width:min(54vw,220px)}
+  .display{font-size:clamp(48px,13vw,68px);margin-bottom:14px}
+  .hero__position{font-size:17px;margin-bottom:12px}
+  .lede{font-size:18px;margin-bottom:12px}
+  .hero__meta{margin-bottom:16px}
   .facts{grid-template-columns:1fr 1fr}
   .top__nav a:not(.btn){display:none}
   .venue__stamp{order:-1}
